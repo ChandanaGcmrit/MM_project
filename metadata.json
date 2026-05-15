@@ -1,0 +1,6 @@
+{
+  "name": "Matru-Sneh Health",
+  "description": "A 'Pocket Pregnancy Guide' for rural maternal health tracking, featuring baby growth updates in Kannada, a kick counter, and nutrition checklists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
